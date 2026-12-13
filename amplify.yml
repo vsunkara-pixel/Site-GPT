@@ -3,9 +3,9 @@ frontend:
   phases:
     build:
       commands:
-        - npm run build
+        - echo "Static site, no build step"
   artifacts:
-    baseDirectory: dist
+    baseDirectory: /
     files:
       - '**/*'
   cache:

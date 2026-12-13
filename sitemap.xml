@@ -1,7 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://venkarealty.com/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://venkarealty.com/guides/chester-county-pa.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://venkarealty.com/guides/lehigh-valley-pa.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://venkarealty.com/guides/new-castle-county-de.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://venkarealty.com/</loc></url>
+  <url><loc>https://venkarealty.com/privacy/</loc></url>
+  <url><loc>https://venkarealty.com/buy/</loc></url>
+  <url><loc>https://venkarealty.com/sell/</loc></url>
+  <url><loc>https://venkarealty.com/rentals/</loc></url>
+  <url><loc>https://venkarealty.com/investments/</loc></url>
+  <url><loc>https://venkarealty.com/commercial/</loc></url>
+  <url><loc>https://venkarealty.com/new-construction/</loc></url>
+  <url><loc>https://venkarealty.com/sold/</loc></url>
+  <url><loc>https://venkarealty.com/about/</loc></url>
+  <url><loc>https://venkarealty.com/home-value/</loc></url>
+  <url><loc>https://venkarealty.com/mortgage-calculator/</loc></url>
+  <url><loc>https://venkarealty.com/areas/downingtown-pa/</loc></url>
+  <url><loc>https://venkarealty.com/areas/exton-pa/</loc></url>
+  <url><loc>https://venkarealty.com/areas/west-chester-pa/</loc></url>
+  <url><loc>https://venkarealty.com/areas/malvern-pa/</loc></url>
+  <url><loc>https://venkarealty.com/areas/chester-springs-pa/</loc></url>
+  <url><loc>https://venkarealty.com/areas/glen-mills-pa/</loc></url>
+  <url><loc>https://venkarealty.com/areas/macungie-pa/</loc></url>
+  <url><loc>https://venkarealty.com/areas/new-castle-de/</loc></url>
+  <url><loc>https://venkarealty.com/areas/middletown-de/</loc></url>
+  <url><loc>https://venkarealty.com/guides/chester-county-pa.html</loc></url>
+  <url><loc>https://venkarealty.com/guides/lehigh-valley-pa.html</loc></url>
+  <url><loc>https://venkarealty.com/guides/new-castle-county-de.html</loc></url>
 </urlset>
